@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>뉴스 단어 저장</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./sidepanel.js"></script>
+  </head>
+  <body>
+    <main class="panel">
+      <h1>뉴스 단어 저장</h1>
+      <p id="empty-state" class="empty-state">단어를 드래그해 보세요</p>
+      <section id="selection" class="selection" aria-live="polite" hidden>
+        <h2 id="selected-word"></h2>
+        <p id="selected-meaning" class="meaning" role="status"></p>
+        <p id="selected-example" class="example"></p>
+        <p id="record-status" class="record-status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "뉴스 단어 저장",
+  "version": "0.1.0",
+  "description": "영어 뉴스에서 단어를 선택해 뜻과 예문을 저장합니다.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.mymemory.translated.net/*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "action": {},
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "src/content/selection.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
